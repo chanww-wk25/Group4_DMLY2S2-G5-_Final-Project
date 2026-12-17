@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artist Biography</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua&family=Kaushan+Script&family=Lora:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles (one file has everything) -->
+  <link rel="stylesheet" href="Artist Biography.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-xl">
+    <div class="container">
+      <div class="row w-100 align-items-center">
+        <div class="col-12 col-lg-3">
+          <div class="nav-left">
+            <a href="index.html" class="nav-back">
+              <img src="Image/back button.png" alt="Back">
+            </a>
+            <a href="#" class="nav-logo">
+              <img src="Image/Logo.png" alt="Vincent Van Gogh Archive">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+                    aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+              <img src="Image/menu.png" class="menu-img" alt="Menu">
+            </button>
+          </div>
+        </div>
+        <div class="col-12 col-lg-9">
+          <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="Artist Biography.html">Artist Biography</a></li>
+              <li class="nav-item"><a class="nav-link" href="AboutThisArchive.html">About This Archive</a></li>
+              <li class="nav-item"><a class="nav-link" href="Artworks Archive All.html">Artwork Archive</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page title banner -->
+  <header class="top">
+    <h1 class="page-title">Artist Biography</h1>
+  </header>
+
+  <main class="bio-page">
+
+    <!-- BIOGRAPHY INTRODUCTION: image left, facts right -->
+    <section class="biography">
+      <h2>Vincent Van Gogh Biography</h2>
+
+      <div class="intro-content image-left">
+        <div class="image-frame">
+          <img src="Image/biography/Artist biography.png" alt="Vincent van Gogh portrait">
+        </div>
+
+        <div class="intro-text">
+          <div class="artist-details">
+            <p><strong>Full Name:</strong> <span>Vincent Willem van Gogh</span></p>
+            <p><strong>Date of Birth:</strong> <span>30 March 1853</span></p>
+            <p><strong>Place of Birth:</strong> <span>Zundert, Netherlands</span></p>
+            <p><strong>Nationality:</strong> <span>Dutch</span></p>
+            <p><strong>Profession:</strong> <span>Painter</span></p>
+            <p><strong>Known For:</strong> <span>Expressive paintings, drawings, distinctive use of colour and bold brushstrokes</span></p>
+            <p><strong>Artistic Output:</strong> <span>Nearly 900 paintings throughout his approximately ten-year artistic career</span></p>
+            <p><strong>Date of Death:</strong> <span>29 July 1890</span></p>
+            <p><strong>Place of Death:</strong> <span>Auvers-sur-Oise, France</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EARLY LIFE: text left, image right -->
+    <section class="history-section">
+      <h2>Early Life (1853–1880)</h2>
+
+      <div class="history-content image-right">
+        <div class="history-text">
+          <p>
+            Vincent van Gogh came from a very religious background. His father, Theodorus van Gogh, was
+            a Protestant minister. At the age of 16 years, Vincent started working for the art
+            dealership Goupil &amp; Cie. However, he did not succeed at this career and went to London and
+            Paris to pursue other careers without success.
+          </p>
+        </div>
+
+        <div class="image-frame">
+          <img src="Image/biography/Early life image.png" alt="Early life">
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTISTIC CAREER: paragraph, then 3 images (carousel on phones) -->
+    <section class="career-section">
+      <h2>Artistic Career (1880–1890)</h2>
+
+      <p class="career-description">
+        The artistic life of Vincent van Gogh began in 1880; he started his painting career by making
+        drawings and painting rural scenes. The painter moved to Paris in 1886, and there he came across
+        many new forms of art and started using more vivid colors. In 1888, van Gogh went to Arles, France,
+        to paint some well-known paintings, including Sunflowers.
+      </p>
+
+      <div class="gallery-carousel">
+        <div class="artwork-gallery" id="artGallery">
+          <div class="artwork-card">
+            <img src="Image/biography/Artistic Career image 1.png" alt="Van Gogh artwork 1">
+          </div>
+          <div class="artwork-card">
+            <img src="Image/biography/Artistic Career image 2.png" alt="Van Gogh artwork 2">
+          </div>
+          <div class="artwork-card">
+            <img src="Image/biography/Artistic Career image 3.png" alt="Van Gogh artwork 3">
+          </div>
+        </div>
+
+        <!-- Carousel controls (phones only) -->
+        <div class="art-controls">
+          <button class="art-btn" id="artPrev" aria-label="Previous">&#10094;</button>
+          <div class="art-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <button class="art-btn" id="artNext" aria-label="Next">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEGACY: text left, image right -->
+    <section class="history-section">
+      <h2>Van Gogh's Legacy</h2>
+
+      <div class="history-content image-right">
+        <div class="history-text">
+          <p>
+            Vincent van Gogh left a lasting impact on the art world through his unique artistic style,
+            expressive brushstrokes, and emotional use of colour. Although he received little
+            recognition during his lifetime, his artworks later became some of the most celebrated
+            paintings in history. His creativity and passion continue to inspire artists and art lovers
+            around the world. His legacy lives on through his masterpieces, which remain an important
+            part of art history.
+          </p>
+        </div>
+
+        <div class="image-frame">
+          <img src="Image//biography/Legacy image.png" alt="Vincent van Gogh portrait">
+        </div>
+      </div>
+    </section>
+
+    <!-- CULTURE BACKGROUND: image left, text right -->
+    <section class="background-section">
+      <h2>Culture Background</h2>
+
+      <div class="history-content image-left">
+        <div class="image-frame">
+          <img src="Image/biography/Culture background image.png" alt="Vincent van Gogh painting">
+        </div>
+
+        <div class="history-text">
+          <p>
+            Vincent van Gogh was a Dutch Post-Impressionist painter born in the Netherlands in 1853. His
+            artistic journey was influenced by European culture, particularly Dutch traditions, French
+            art movements and everyday life. His paintings often reflected rural landscapes, nature,
+            working-class people, and daily experiences. Through his distinctive use of bold colours and
+            expressive brushstrokes, he developed an artistic style that influenced modern art and
+            continues to inspire generations.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <a href="homepage.html">
+      <img class="footer-logo" src="Image/Logo.png" alt="Vincent Van Gogh Archive">
+    </a>
+
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a class="active" href="Artist Biography.html">Artist Biography</a></li>
+      <li><a href="AboutThisArchive.html">About This Archive</a></li>
+      <li><a href="Artworks%20Archive%20All.html">Artwork Archive</a></li>
+    </ul>
+
+    <div class="socials">
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="Image/instagram.png" alt="Instagram"></a>
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener"><img src="Image/facebook.png" alt="Facebook"></a>
+      <a href="https://www.tiktok.com/explore?lang=en" target="_blank" rel="noopener"><img src="Image/tiktok.png" alt="TikTok"></a>
+    </div>
+
+    <p class="copy">© 2026 Vincent Van Gogh Archive. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+          crossorigin="anonymous"></script>
+
+  <!-- Artistic Career carousel script (phones) -->
+  <script>
+    (function () {
+      var gallery = document.getElementById('artGallery');
+      var prev = document.getElementById('artPrev');
+      var next = document.getElementById('artNext');
+      var dots = document.querySelectorAll('.art-dots .dot');
+      if (!gallery) return;
+
+      prev.addEventListener('click', function () {
+        gallery.scrollBy({ left: -gallery.clientWidth, behavior: 'smooth' });
+      });
+      next.addEventListener('click', function () {
+        gallery.scrollBy({ left: gallery.clientWidth, behavior: 'smooth' });
+      });
+
+      gallery.addEventListener('scroll', function () {
+        var page = Math.round(gallery.scrollLeft / gallery.clientWidth);
+        dots.forEach(function (d, i) { d.classList.toggle('active', i === page); });
+      });
+    })();
+  </script>
+
+</body>
+</html>
+

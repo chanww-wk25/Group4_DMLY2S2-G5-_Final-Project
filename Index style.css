@@ -1,0 +1,791 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    background-color: #CFBA9B;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/*Logo & Icon*/
+.logo-img {
+    width: 206px;
+    border-radius: 160px;
+    filter: drop-shadow(2px 2px 5px #ffffff);
+}
+
+.back-img {
+    width: 64px;
+    height: auto;
+    cursor: pointer;
+    transition: 0.3s;
+    align-content: center;
+}
+
+.menu-img {
+    width: 40px;
+    height: auto;
+}
+
+
+/* Navbar Styling */
+.navbar {
+    position: absolute;
+    width: 100%;
+    margin: 0;
+    padding: 0 5%;
+    background-color: rgba(82, 44, 31, 0.7);
+    color: white;
+    justify-content: center;
+}
+
+/* NAVBAR LINKS */
+
+.navbar-nav {
+    margin-left: auto;
+    gap: 35px;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar .nav-link {
+    color: white;
+    font-size: 20px;
+    font-family: "Inknut Antiqua", serif;
+    margin-left: 0;
+    text-align: center;
+}
+
+.navbar-toggler {
+    border: none;
+    box-shadow: none;
+}
+
+/* WHEN MOUSE HOVER */
+.navbar .nav-link:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+/* WHEN CLICKED / ACTIVE */
+.navbar .nav-link.active {
+    text-decoration: underline;
+    color: white;
+}
+
+/* Cover section */
+.cover {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("Image/Homepage background.png");
+    background-size: 100% 100%;
+    background-position: center top;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main Title */
+.cover h1 {
+font-family: "Kaushan Script", cursive;
+    font-size: 70px;
+    line-height: 1.2;
+    margin-bottom: 35px;
+    color: white;
+}
+
+/* Cover Content */
+.cover-content {
+    width: 100%;
+    color: white;
+    justify-content: center;
+    align-content: center;
+    margin-left: 100px;
+}
+
+/* Subtitle */
+.cover-subtitle1 {
+    font-family: "Inknut Antiqua", serif;
+    font-size: 36px;
+    line-height: 1.5;
+    margin-bottom: 35px;
+    margin-top: 161px;
+    color: white;
+}
+
+.cover-subtitle2 {
+    font-family: "Inknut Antiqua", serif;
+    font-size: 36px;
+    line-height: 1.5;
+    margin-bottom: 35px;
+    color: white;
+}
+
+/* Button */
+.my-btn {
+    display: inline-block;
+    padding: 12px 35px;
+    border-radius: 100px;
+    background-color: #522C1F;
+    color: white;
+    text-decoration: none;
+    font-family: "Inknut Antiqua", serif;
+    font-size: 28px;
+    transition: background-color 0.3s ease;
+}
+
+.my-btn:hover {
+    background-color: #CFBA9B;
+    color: white;
+}
+
+/* Font Change*/
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Kaushan Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+p {
+    font-family: "Inknut Antiqua", serif;
+}
+
+/* About This Archive */
+.about-section {
+    width: 100%;
+    background-color: #CFBA9B;
+    padding: 80px 5%;
+}
+
+.about-row {
+    display: flex;
+    align-items: center;
+}
+
+.about-image {
+    padding: 20px;
+}
+
+.about-img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+.about-content {
+    padding: 30px;
+    text-align: left;
+}
+
+.about-content h2 {
+    font-family: "Kaushan Script", cursive;
+    font-size: 70px;
+    margin-bottom: 35px;
+    color: black;
+}
+
+.about-content p {
+    font-family: "Inknut Antiqua", serif;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+    color: black;
+}
+
+.my-btn2 {
+    display: inline-block;
+    padding: 10px 35px;
+    border-radius: 100px;
+    background-color: #522C1F;
+    color: white;
+    text-decoration: none;
+    font-family: "Inknut Antiqua", serif;
+    font-size: 28px;
+    transition: background-color 0.3s ease;
+    align-items: flex-end;
+}
+
+.my-btn2:hover {
+    background-color: #B89E91;
+    color: white;
+}
+
+/* Vincent Van Gogh Artworks Archive */
+
+.archive-section {
+    padding: 70px 40px;
+    background-color: #b49c91;
+}
+
+/* Text Content */
+
+.archive-content {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.archive-content h2 {
+    margin-bottom: 35px;
+    font-size: 70px;
+    margin-top: 50px;
+}
+
+.archive-content p {
+    margin-bottom: 35px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Artwork Cards */
+
+.archive-cards {
+    max-width: 900px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+
+.archive-card {
+    min-width: 0;
+}
+
+.card-style {
+    background-color: #987057;
+    border: none;
+    border-radius: 25px;
+    padding: 18px;
+    height: 100%;
+    text-align: center;
+}
+
+.card-img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50px;
+    padding: 5%;
+}
+
+.card-style .card-body {
+    padding: 12px 0 0;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-style .card-title {
+    color: white;
+    margin-bottom: 35px;
+}
+
+.card-style .card-text {
+    color: white;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.archive-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 45px;
+}
+
+.my-btn3 {
+    display: inline-block;
+    padding: 10px 35px;
+    border-radius: 100px;
+    background-color: #522C1F;
+    color: white;
+    text-decoration: none;
+    font-family: "Inknut Antiqua", serif;
+    font-size: 28px;
+    transition: background-color 0.3s ease;
+    align-items: center;
+    margin-top: auto;
+    align-self: center;
+}
+
+.my-btn3:hover {
+    background-color: #B89E91;
+    color: white;
+}
+
+/* Footer */
+.footer {
+    width: 100%;
+    background-image: url(Image/Footer.png);
+    background-size: 100% 100%;
+    color: white;
+    padding: 5%;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Social Media */
+.footer-social-icon {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 35px;
+}
+
+.footer-social-icon img {
+    width: 56px;
+    height: 56px;
+}
+
+/* Logo */
+.footer-logo-img {
+    width: 207px;
+    border-radius: 50%;
+    margin-bottom: 35px;
+}
+
+/* Footer Navigation */
+.footer-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 35px;
+}
+
+.footer-nav a {
+    font-family: "Inknut Antiqua", serif;
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+}
+
+/*When mouse hover*/
+.footer-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Copyright */
+.footer-bottom h3{
+    font-size: 12px;
+}
+
+
+/* ===== Tablet Responsive ===== */
+@media (max-width: 1024px){
+    .cover {
+        background-size: 100% 100%;
+        background-position: center;
+        height: auto;
+        padding: 5%;
+    }
+    
+    .logo-img {
+    width: 156px;
+    border-radius: 160px;
+    filter: drop-shadow(2px 2px 5px #ffffff);
+    }
+    
+    .cover h1 { 
+        font-size: 50px;
+    }
+    
+    .cover-subtitle1 { 
+        font-size: 24px; 
+        margin-top: 144px; 
+    }
+    
+    .cover-subtitle2 { 
+        font-size: 24px; 
+    }
+    
+    .cover-content {
+        width: 90%;
+        margin-left: 60px;
+        justify-content: center;
+        align-content: center;
+        text-align: left;
+    }
+    
+    .my-btn { 
+        font-size: 20px; 
+    }
+    
+    .my-btn2 { 
+        font-size: 20px; 
+    }
+    
+    .menu-img {
+        width: 49px;
+    }
+    
+    .navbar-toggler {
+        display: block !important;
+    }
+    
+    .navbar-nav .nav-link {
+        text-align: center;
+        margin-left: 220px;
+    }
+    
+    .navbar-nav {
+    margin-left: auto;
+    gap: 35px;
+    justify-content: center;
+    margin-bottom: 35px;
+    }
+    
+    .about-section { 
+        padding: 35px 3%; 
+    }
+    
+    .about-content h2 { 
+        font-size: 50px; 
+    }
+    
+    .archive-content p {
+        font-size: 16px;
+    }
+    
+    .about-img { 
+        aspect-ratio: 3 / 4; 
+    }
+    
+    /*Archive*/
+    .archive-section {
+        background-color: #b49c91;
+    }
+
+    .archive-content {
+        text-align: center;
+    }
+    
+    .archive-content h2 {
+        font-size: 50px;
+    }
+    
+    .archive-content p {
+        font-size: 16px;
+    }
+
+    .archive-cards {
+        display: flex;
+        gap: 25px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .archive-card {
+        flex: 0 0 calc((100% - 50px) / 3);
+        scroll-snap-align: start;
+    }
+    
+    .card-style .card-title {
+        color: white;
+        margin-bottom: 25px;
+        font-size: 28px;
+    }
+
+    .card-style .card-text {
+        color: white;
+        line-height: 1.8;
+        margin-bottom: 25px;
+        font-size: 16px;
+    }
+
+    .card-style {
+        padding: 12px;
+    }
+
+    .card-img {
+        border-radius: 25px;
+    }
+    
+    .my-btn3 { 
+        font-size: 18px; 
+    }
+    
+    .footer {
+        background-size: 100% 100%;
+        background-position: center;
+        text-align: center;
+        padding: 5%;
+    }
+
+    .footer-logo-img {
+        width: 156px;
+        margin-bottom: 14px;
+        margin-top: 14px;
+    }
+
+    .footer-content {
+        gap: 0;
+    }
+    
+    .footer-nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 25px;
+        font-size: 16px;
+    }
+
+    .footer-social-icon img {
+        width: 56px;
+        height: auto;
+        margin: 16px 8px;
+        aspect-ratio: 3 / 3;
+    }
+
+    .footer-bottom h3 {
+        font-size: 12px;
+        margin-top: 0;
+        padding-top: 0;
+    }
+    
+}
+
+/* ===== Mobile Responsive ===== */
+@media (max-width: 768px){
+    
+    .cover {
+        background-size: 100% 100%;
+        background-position: center;
+        height: auto;
+        min-height: 35vh;
+    }
+    
+    .logo-img {
+    width: 72px;
+    border-radius: 160px;
+    filter: drop-shadow(2px 2px 5px #ffffff);
+    }
+    
+    .menu-img {
+        width: 27px;
+    }
+    
+    .cover h1 { 
+        font-size: 20px;
+        margin-bottom: 5px;
+    }
+    
+    .cover-subtitle1 { 
+        font-size: 10px; 
+        margin-top: 30.5px; 
+        margin-bottom: 5px;
+    }
+    
+    .cover-subtitle2 { 
+        font-size: 10px; 
+        margin-bottom: 5px;
+    }
+    
+    .cover-content {
+        width: 90%;
+        margin-left: 25px;
+        justify-content: center;
+        align-content: center;
+        text-align: left;
+    }
+    
+    .my-btn { 
+        font-size: 9px; 
+    }
+    
+    .navbar-toggler {
+        display: block !important;
+    }
+    
+    .navbar-nav {
+        justify-content: center;
+        padding: 6px 0;
+        margin: 0;
+    }
+    
+    .navbar-nav .nav-link {
+        text-align: center;
+        font-size: 11px;
+        padding: 0;
+        margin-left: 0;
+    }
+    
+    .my-btn {
+    display: inline-block;
+    padding: 5px 27px;
+    border-radius: 100px;
+    background-color: #522C1F;
+    color: white;
+    text-decoration: none;
+    font-family: "Inknut Antiqua", serif;
+    font-size: 10px;
+    transition: background-color 0.3s ease;
+    }
+    
+    .my-btn2{
+        font-size: 10px;
+        padding: 5px 27px;
+    }
+    
+    .about-content {
+        text-align-last: left;
+        padding: 16px;
+    }
+    
+    .about-content p {
+        text-align: left;
+        font-size: 11px;
+        margin-bottom: 16px;
+    }
+    
+    .about-section { 
+        padding: 10px 3%; 
+    }
+    
+    .about-content h2 { 
+        font-size: 24px; 
+        margin-bottom: 16px;
+    }
+    
+    .about-img { 
+        aspect-ratio: 4 / 3; 
+        margin-bottom: 0;
+        margin-top: 0;
+    }
+    
+    /*Archive*/
+     .archive-section {
+        padding: 15px 5% 15px;
+        background-color: #B89E91;
+    }
+
+    .archive-content {
+        text-align: left;
+        margin-bottom: 25px;
+        margin-top: 0;
+    }
+
+    .archive-content h2 {
+        margin-bottom: 6px;
+        font-size: 24px;
+    }
+
+    .archive-content p {
+        line-height: 1.8;
+        margin-bottom: 25px;
+        font-size: 11px;
+    }
+
+    .archive-cards {
+        display: flex;
+        gap: 18px;
+        height: auto;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .archive-card {
+        flex: 0 0 calc((100% - 18px) / 2);
+        scroll-snap-align: start;
+        height: auto;
+    }
+
+    .card-style {
+        padding: 10px;
+        border-radius: 31px;
+    }
+
+    .card-img {
+        border-radius: 25px;
+    }
+
+    .card-style .card-body {
+        padding-top: 10px;
+    }
+
+    .card-style .card-title {
+        margin-bottom: 20px;
+        font-size: 24px;
+    }
+
+    .card-style .card-text {
+        line-height: 1.8;
+        margin-bottom: 20px;
+        font-size: 11px;
+    }
+    
+    .my-btn3{
+        font-size: 10px;
+        padding: 5px 27px;
+    }
+    
+    
+    /*Footer*/
+    .footer {
+        background-size: cover;
+        background-position: center top;
+        text-align: center;
+        padding: 5px;
+        min-height: 21vh;
+    }
+
+    .footer-logo-img {
+        width: 94px;
+        margin-bottom: 6px;
+        margin-top: 6px;
+    }
+
+    .footer-content {
+        gap: 0;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .footer-nav a {
+        color: white;
+        text-decoration: none;
+        margin: -12px;
+        font-size: 9px;
+    }
+
+    .footer-social-icon img {
+        width: 25px;
+        height: auto;
+        margin: 0;
+        aspect-ratio: 3 / 3;
+    }
+
+    .footer-bottom h3 {
+        font-size: 9px;
+        margin-top: 0;
+        padding-top: 0;
+    }
+}
+
+
+
+
+
+
+
+
+
+

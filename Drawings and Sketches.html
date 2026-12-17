@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oil Paintings</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua&family=Kaushan+Script&family=Lora:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles (one file has everything) -->
+  <link rel="stylesheet" href="Drawings%20and%20Sketches.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <div class="row w-100 align-items-center">
+        <div class="col-12 col-lg-3">
+          <div class="nav-left">
+            <a href="index.html" class="nav-back">
+              <img src="Image/back%20button.png" alt="Back">
+            </a>
+            <a href="homepage.html" class="nav-logo">
+              <img src="Image/Logo.png" alt="Vincent Van Gogh Archive">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+                    aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+              <img src="Image/menu.png" class="menu-img" alt="Menu">
+            </button>
+          </div>
+        </div>
+        <div class="col-12 col-lg-9">
+          <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="Artist Biography.html">Artist Biography</a></li>
+              <li class="nav-item"><a class="nav-link" href="AboutThisArchive.html">About This Archive</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="Artworks%20Archive%20All.html">Artwork Archive</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page title banner -->
+  <header class="top">
+    <h1 class="page-title">Drawings & Sketches</h1>
+  </header>
+
+  <main class="art-page">
+
+    <!-- Category buttons -->
+    <nav class="sub-nav" aria-label="Artwork categories">
+        <a class="tab-btn" aria-current="page" href="Artworks%20Archive%20All.html">All</a>
+      <a class="tab-btn" aria-current="page" href="Oil%20painting%20archive.html">Oil Paintings</a>
+      <a class="tab-btn active" href="Drawings%20and%20Sketches.html">Drawings &amp; Sketches</a>
+      <a class="tab-btn" href="Watercolor%20Archive.html">Watercolors</a>
+      <a class="tab-btn" href="Prints%20and%20Letters%20with%20Sketches%20Archive.html">Prints &amp; Letters with Sketches</a>
+    </nav>
+
+    <!-- Gallery: 2 rows of 3. Replace each href="#" with that painting's own page -->
+    <div class="art-grid">
+        <a class="nav-link" href="Drawing%20and%20sketch.html"><img src="Image/artwork%20archive/drawing%201.png" alt="Image-img"></a>
+        <a class="nav-link" href="Drawing%20and%20sketch%202.html"><img src="Image/artwork%20archive/drawing%202.png" alt="Image-img"></a>
+      <img src="Image/artwork%20archive/drawing%203.png" alt="Image-img">
+      <img src="Image/artwork%20archive/drawing%204.png" alt="Image-img">
+      <img src="Image/artwork%20archive/drawing%205.png" alt="Image-img">
+      <img src="Image/artwork%20archive/drawing%206.png" alt="Image-img">
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+      <img class="footer-logo" src="Image/Logo.png" alt="Vincent Van Gogh Archive">
+    
+
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="Artist Biography.html">Artist Biography</a></li>
+      <li><a href="AboutThisArchive.html">About This Archive</a></li>
+      <li><a class="active" href="Artworks%20Archive%20All.html">Artwork Archive</a></li>
+    </ul>
+
+    <div class="socials">
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="Image/instagram.png" alt="Instagram"></a>
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener"><img src="Image/facebook.png" alt="Facebook"></a>
+      <a href="https://www.tiktok.com/explore?lang=en" target="_blank" rel="noopener"><img src="Image/tiktok.png" alt="TikTok"></a>
+    </div>
+
+    <p class="copy">© 2026 Vincent Van Gogh Archive. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+          crossorigin="anonymous"></script>
+
+</body>
+</html>

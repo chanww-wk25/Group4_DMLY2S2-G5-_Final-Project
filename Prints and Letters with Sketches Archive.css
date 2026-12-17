@@ -1,0 +1,293 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary: #5e2316;
+  --primary-light: #94503f;
+}
+
+html, body {
+  background-color: #CFBA9B;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  font-family: "Lora", serif;
+  color: #2b1a14;
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+a { text-decoration: none; color: inherit; }
+
+/* -- Navbar -- */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: auto;
+  margin: 0;
+  padding: 8px 5%;
+  background-color: rgba(82, 44, 31, 0.7);
+  color: white;
+  z-index: 10;
+}
+
+.navbar .container {
+  width: 100%;
+  max-width: 100%;
+}
+
+.navbar .row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.navbar-nav {
+  margin-left: auto;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar .nav-link {
+  color: white;
+  font-size: 20px;
+  font-family: "Inknut Antiqua", serif;
+  margin-left: 0;
+  text-align: center;
+  padding: 0;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  text-decoration: underline;
+  color: white;
+}
+
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--primary);
+  --bs-btn-border-color: var(--primary);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--primary-light);
+  --bs-btn-hover-border-color: var(--primary-light);
+  margin-left: 24px;
+}
+
+/* -- Back icon + logo --*/
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-back img { width: 28px; height: auto; }
+.nav-logo img { width: 120px; height: auto; }
+
+.nav-back:hover,
+.nav-logo:hover { opacity: 0.8; }
+
+/* -- Hamburger icon -- */
+.menu-img { width: 36px; height: auto; }
+
+.navbar .navbar-toggler,
+.navbar .navbar-toggler:hover,
+.navbar .navbar-toggler:focus,
+.navbar .navbar-toggler:active {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  padding: 4px;
+  margin-left: auto;
+}
+
+/* -- Title banner -- */
+.top {
+  background: url("Image/Subpage background.png") center / cover no-repeat;
+  width: 100%;
+  max-width: 100%;
+  padding: 110px 20px 0;      
+  height: 330px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-title {
+  font-family: "Kaushan Script", cursive;
+  font-weight: 400;
+  font-size: clamp(36px, 6vw, 64px);
+  line-height: 1;
+  text-align: center;
+  margin: 0;
+}
+
+/* -- Page wrapper -- */
+.art-page {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px 60px;
+}
+
+/* -- Category buttons -- */
+.sub-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px 24px;                 
+  margin: 10px 0 40px;
+}
+
+.tab-btn {
+  display: inline-block;
+  padding: 8px 22px;
+  border: 2px solid #5e2316;
+  border-radius: 999px;
+  background: transparent;
+  color: #5e2316;
+  font-family: "Inknut Antiqua", serif;
+  font-size: 14px;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+
+.tab-btn:hover {
+  background: #94503f;
+  border-color: #94503f;
+  color: #fff;
+}
+
+/* current page */
+.tab-btn.active {
+  background: #5e2316;
+  color: #fff;
+  pointer-events: none;
+}
+
+/* -- Gallery: 2 rows of 3, even spacing -- */
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;                     
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.art-grid a { display: block; }
+
+.art-grid img {
+  width: 100%;
+  aspect-ratio: 5 / 6;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.art-grid img:hover { transform: scale(1.03); }
+
+/* -- Footer -- */
+.footer {
+  background: url("Image/Footer.png") center / cover no-repeat, #8b4a3a;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px 20px;
+  width: 100%;
+  max-width: 100%;
+}
+
+.footer-logo { width: 60px; margin: 0 auto 12px; }
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 16px;
+}
+
+.footer-links a {
+  color: #fff;
+  font-family: "Inknut Antiqua", serif;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer-links a:hover,
+.footer-links a.active { text-decoration: underline; }
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.socials img { width: 22px; }
+
+.copy { font-size: 10px; opacity: 0.8; }
+
+/* -- Laptop: keep menu links in one row --*/
+@media (min-width: 992px) and (max-width: 1100px) {
+  .navbar .container { max-width: 100%; padding: 0 10px; }
+  .navbar .col-lg-3 { width: 22%; }
+  .navbar .col-lg-9 { width: 78%; }
+
+  .nav-back img { width: 22px; }
+  .nav-logo img { width: 70px; }
+
+  .navbar-nav { flex-direction: row; flex-wrap: nowrap; gap: 14px; }
+  .navbar .nav-link { font-size: 14px; white-space: nowrap; }
+}
+
+/* -- Tablet + phone: hamburger menu, links centred -- */
+@media (max-width: 991px) {
+  .navbar-collapse { text-align: center; }
+
+  .navbar-nav {
+    width: 100%;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    margin-top: 10px;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+  }
+
+  .navbar .nav-link {
+    width: 100%;
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .btn-primary { display: block; margin: 10px auto; }
+
+  .top { padding-top: 80px; height: 280px; }
+
+  .sub-nav { gap: 12px 16px; }
+  .tab-btn { font-size: 13px; padding: 7px 18px; }
+}
+
+/* -- Phones: still 2 rows of 3 --*/
+@media (max-width: 575px) {
+  .top { height: 240px; }
+  .page-title { font-size: 32px; }
+
+  .art-page { padding-left: 16px; padding-right: 16px; }
+
+  .sub-nav { gap: 10px 10px; margin-bottom: 28px; }
+  .tab-btn { font-size: 11px; padding: 6px 12px; }
+
+  .art-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+}
